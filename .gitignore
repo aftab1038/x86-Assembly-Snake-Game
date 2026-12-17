@@ -1,0 +1,38 @@
+# Visual Studio user and workspace files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Compiled output and intermediates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+ipch/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+*.res
+*.aps
+*.ipch
+*.pch
+*.exp
+*.lib
+
+# Runtime data (created by the game)
+highscore.txt
+
+# OS files
+.DS_Store
+Thumbs.db

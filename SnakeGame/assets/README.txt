@@ -1,0 +1,1 @@
+24-bit RGB BMP assets. Window client area 1280 x 720. Grid origin (48,108), 40 x 20 cells, 24 px per cell. Sprite transparency key RGB(255,0,255), use GDI TransparentBlt or a mask. Head faces right; rotate or mirror for other directions. Scoreboard values draw at x=1047, y=140+66*i. Background is static. These assets are not a game executable.
